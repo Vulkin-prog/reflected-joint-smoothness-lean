@@ -1,0 +1,438 @@
+[
+  {
+    "env": "theorem",
+    "source": "reflected-liouville/introduction.tex",
+    "start": 33,
+    "end": 49,
+    "labels": [
+      "thm:main",
+      "eq:main-cancellation",
+      "eq:main-signs"
+    ],
+    "caption": "Reflected signs from a marked estimate",
+    "refs": [
+      "eq:marked-estimate"
+    ],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 2,
+    "number": "Theorem 1.1",
+    "sha256": "f3a7dedf41fc8776618bcc936f7462d8eafc59133facb5dca55a2ba113e98ba1"
+  },
+  {
+    "env": "theorem",
+    "source": "reflected-liouville/introduction.tex",
+    "start": 60,
+    "end": 72,
+    "labels": [
+      "thm:joint",
+      "eq:joint-main"
+    ],
+    "caption": "The joint sign and smoothness law",
+    "refs": [
+      "eq:marked-estimate"
+    ],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 3,
+    "number": "Theorem 1.2",
+    "sha256": "3c8173408434ad70b2b970a907302a0fcc84aaaabf6523ba1c18dcba9752a144"
+  },
+  {
+    "env": "proposition",
+    "source": "reflected-liouville/framework.tex",
+    "start": 115,
+    "end": 126,
+    "labels": [
+      "prop:marked",
+      "eq:marked-estimate"
+    ],
+    "caption": "Marked transfer at a common outer scale, candidate",
+    "refs": [
+      "eq:nearby-target",
+      "eq:blocks",
+      "eq:observations"
+    ],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 8,
+    "number": "Proposition 2.2",
+    "sha256": "08ce35357073f52eff1251396fd73f41ab084520522c43ee344cffbce70899ae"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected-liouville/deweighting.tex",
+    "start": 8,
+    "end": 16,
+    "labels": [
+      "lem:regular-colours",
+      "eq:bad-colour-prob"
+    ],
+    "caption": "Simultaneous regularity",
+    "refs": [
+      "eq:nearby-target",
+      "eq:regularity"
+    ],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 8,
+    "number": "Lemma 3.1",
+    "sha256": "0e8f29efe80e2ac907f8a1ed17d32b15942d342031712aca44c5dee90cb8485a"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected-liouville/deweighting.tex",
+    "start": 62,
+    "end": 81,
+    "labels": [
+      "lem:occupancy",
+      "eq:q-expectation",
+      "eq:q-lower",
+      "eq:two-q"
+    ],
+    "caption": "Averaging the colours of distinct primes",
+    "refs": [
+      "eq:weight"
+    ],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 9,
+    "number": "Lemma 3.2",
+    "sha256": "8cc95760c4937b845c374b53a79a275cab0a4fbc0998fbd3075a9e33bef0990d"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected-liouville/deweighting.tex",
+    "start": 104,
+    "end": 112,
+    "labels": [
+      "lem:typical",
+      "eq:typical-density"
+    ],
+    "caption": "Typical counts",
+    "refs": [],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 10,
+    "number": "Lemma 3.3",
+    "sha256": "e04917cd141fdb0ba04f30cb7e33f493a05fceae0ccc551b134e038aee727db2"
+  },
+  {
+    "env": "proposition",
+    "source": "reflected-liouville/deweighting.tex",
+    "start": 190,
+    "end": 200,
+    "labels": [
+      "prop:primitive",
+      "eq:primitive-unweighted"
+    ],
+    "caption": "Removal of the weights on primitive pairs",
+    "refs": [
+      "eq:marked-estimate"
+    ],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 11,
+    "number": "Proposition 3.4",
+    "sha256": "8360ec97a7bb98e7b83acbefd7b9f28538b0aa710003810c76987d6374dff4e2"
+  },
+  {
+    "env": "proposition",
+    "source": "reflected-liouville/deweighting.tex",
+    "start": 243,
+    "end": 251,
+    "labels": [
+      "prop:typ-cost"
+    ],
+    "caption": "A sufficient exponent for colour averaging",
+    "refs": [
+      "eq:marked-estimate",
+      "eq:primitive-unweighted"
+    ],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 12,
+    "number": "Proposition 3.5",
+    "sha256": "b690e9ee4d1efbea21cb7bc11a0927ff17de93e26610a8be056eebedccda9e06"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected-liouville/ordinary.tex",
+    "start": 6,
+    "end": 15,
+    "labels": [
+      "lem:gcd-tail",
+      "eq:gcd-tail"
+    ],
+    "caption": "Common-divisor tails",
+    "refs": [],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 13,
+    "number": "Lemma 4.1",
+    "sha256": "f97647714f5d8efacfb7a0f58efbc91e5f28c693c0879389d5ec64c2b8934e18"
+  },
+  {
+    "env": "proposition",
+    "source": "reflected-liouville/ordinary.tex",
+    "start": 34,
+    "end": 47,
+    "labels": [
+      "prop:ordinary-local",
+      "eq:ordinary-local"
+    ],
+    "caption": "Local estimates at the original total",
+    "refs": [
+      "eq:marked-estimate"
+    ],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 14,
+    "number": "Proposition 4.2",
+    "sha256": "6b65922fece484fd8ee6ce9b71f745ea2323aa76bfb6960055cb2e106b7bbb3a"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected-liouville/ordinary.tex",
+    "start": 77,
+    "end": 96,
+    "labels": [
+      "lem:interval-uniformity",
+      "eq:uniform-interval-error"
+    ],
+    "caption": "Uniform absolute errors over intervals",
+    "refs": [],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 15,
+    "number": "Lemma 4.3",
+    "sha256": "23b8e0d075f7094dfb723009a638ae177564d3262d323712c645163a733be0de"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected-liouville/centres.tex",
+    "start": 16,
+    "end": 36,
+    "labels": [
+      "lem:rough-basics",
+      "eq:smooth-tail",
+      "eq:rough-discrepancy",
+      "eq:rough-harmonic"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 16,
+    "number": "Lemma 5.1",
+    "sha256": "11a188a9285a62ef34eb2d6161ffafa0c138cd6cc0d9501827fa5fa54ccc9473"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected-liouville/centres.tex",
+    "start": 99,
+    "end": 109,
+    "labels": [
+      "lem:centre-bounds",
+      "eq:centre-bounds"
+    ],
+    "caption": "Size and variation of the centres",
+    "refs": [],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 17,
+    "number": "Lemma 5.2",
+    "sha256": "fb8a148a5d07f99ede191a7f76113d1e18d25e20a45bd6f6ab6f932674f3a51b"
+  },
+  {
+    "env": "proposition",
+    "source": "reflected-liouville/centres.tex",
+    "start": 149,
+    "end": 165,
+    "labels": [
+      "prop:principal-source",
+      "eq:principal-source"
+    ],
+    "caption": "The principal-character input",
+    "refs": [],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 18,
+    "number": "Proposition 5.3",
+    "sha256": "96e4baf0cc6c8f2a18511d175a276b0bf9762cd8621b8c07338a807db5e8cf69"
+  },
+  {
+    "env": "proposition",
+    "source": "reflected-liouville/centres.tex",
+    "start": 210,
+    "end": 219,
+    "labels": [
+      "prop:one-site"
+    ],
+    "caption": "One-site signs with a local weight",
+    "refs": [],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 20,
+    "number": "Proposition 5.4",
+    "sha256": "7bd440db1cfbc9d3d635881e4c8551d1241780113aadb3a4ca634bbc5f08d5d8"
+  },
+  {
+    "env": "proposition",
+    "source": "reflected-liouville/graph_contract.tex",
+    "start": 109,
+    "end": 162,
+    "labels": [
+      "prop:graph-transfer",
+      "eq:graph-contract"
+    ],
+    "caption": "Transfer for finite prime families, candidate graph argument",
+    "refs": [
+      "eq:parametric-group-data"
+    ],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 22,
+    "number": "Proposition 6.1",
+    "sha256": "cfa1eee4f4805aacc01304b5db7fdfaaed435b1b3a122bd0c4f0277150f93a4f"
+  },
+  {
+    "env": "proposition",
+    "source": "reflected-liouville/marked_assembly.tex",
+    "start": 82,
+    "end": 114,
+    "labels": [
+      "ma11-marked-comparison",
+      "ma11-marked-contract"
+    ],
+    "caption": "Marked comparison with covariant sources, candidate graph argument",
+    "refs": [
+      "prop:graph-transfer",
+      "ma11-covariance",
+      "ma11-principal-input"
+    ],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 36,
+    "number": "Proposition 7.1",
+    "sha256": "888591ed436490263f36e042210ed922ceaab1ae7b463050aa486eb46eac40db"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected-liouville/marked_assembly.tex",
+    "start": 202,
+    "end": 226,
+    "labels": [
+      "ma11-source-lemma",
+      "ma11-residual-coefficient"
+    ],
+    "caption": "The covariant source after selecting one low prime",
+    "refs": [],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 38,
+    "number": "Lemma 7.2",
+    "sha256": "d0db9ba10b19154ed7327ef5f33f2d66432e15cdbb6f928cfb5e18ec3f3ef79d"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected-liouville/extensions.tex",
+    "start": 42,
+    "end": 57,
+    "labels": [
+      "ex-state-masks",
+      "ex-state-mask-law"
+    ],
+    "caption": "Local masks and state probabilities",
+    "refs": [],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 49,
+    "number": "Lemma 8.1",
+    "sha256": "34338985afc032aa33630b02231d31ea1692ac3d9a3d5fa3d8289d90560140aa"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected-liouville/extensions.tex",
+    "start": 102,
+    "end": 118,
+    "labels": [
+      "ex-squarefree-density",
+      "ex-squarefree-product",
+      "ex-squarefree-density-eq"
+    ],
+    "caption": "Two squarefree summands",
+    "refs": [],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 50,
+    "number": "Lemma 8.2",
+    "sha256": "2581ac01a336fd5deb830a900d2660153a9082d02a4011eea81eafc721dd5da1"
+  },
+  {
+    "env": "proposition",
+    "source": "reflected-liouville/extensions.tex",
+    "start": 142,
+    "end": 156,
+    "labels": [
+      "ex-mobius",
+      "ex-mobius-plain",
+      "ex-mobius-smooth"
+    ],
+    "caption": "Prescribed M\\\"obius signs",
+    "refs": [],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 51,
+    "number": "Proposition 8.3",
+    "sha256": "75a81bf5bc5f90c10a6ae2771cefc8516e32d84e9e4a44f18bcd08da0e9e1023"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected-liouville/extensions.tex",
+    "start": 193,
+    "end": 212,
+    "labels": [
+      "ex-local-correction",
+      "ex-prime-budget",
+      "ex-exception-budget",
+      "ex-local-correction-eq"
+    ],
+    "caption": "Reduction to Liouville with a local factor",
+    "refs": [],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 52,
+    "number": "Lemma 8.4",
+    "sha256": "dfa8a16de4ca0510ba72bde7a33f0bfe72bfcf9c75d71d28721a1f8fe455278b"
+  },
+  {
+    "env": "proposition",
+    "source": "reflected-liouville/extensions.tex",
+    "start": 228,
+    "end": 239,
+    "labels": [
+      "ex-uniform-budget",
+      "ex-budget-joint"
+    ],
+    "caption": "Uniform signs under prime perturbations",
+    "refs": [
+      "ex-prime-budget"
+    ],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 52,
+    "number": "Proposition 8.5",
+    "sha256": "0aa14cf6ee162c2fc1197aa930dca4a554de57334403d2961eef12217c467479"
+  },
+  {
+    "env": "corollary",
+    "source": "reflected-liouville/extensions.tex",
+    "start": 273,
+    "end": 282,
+    "labels": [
+      "ex-coefficients",
+      "ex-coefficient-correlation"
+    ],
+    "caption": "Positive linear equations",
+    "refs": [
+      "eq:marked-estimate"
+    ],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 53,
+    "number": "Corollary 8.6",
+    "sha256": "2e01a0d7ddd68018748e4c2a341aeaa87d3457f1cb7aa54a587f6b9e63b4e2ad"
+  },
+  {
+    "env": "corollary",
+    "source": "reflected-liouville/extensions.tex",
+    "start": 299,
+    "end": 311,
+    "labels": [
+      "cor:two-cutoffs"
+    ],
+    "caption": "Two smoothness thresholds",
+    "refs": [],
+    "pdf": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+    "page": 54,
+    "number": "Corollary 8.7",
+    "sha256": "440d36be1439d2e292edb817aebeaa26d09461a79bb80b2f84fc70278280adc1"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "id": 24578924,
+  "title": "Reflected Liouville correlations and joint smoothness laws",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.24578924",
+  "conceptdoi": "10.5281/zenodo.24578923",
+  "publication_date": "2026-11-27",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf",
+      "url": "https://zenodo.org/api/records/24578924/files/Reflected_Liouville_Correlations_v1_4_2026-11-27.pdf/content",
+      "size": 420339,
+      "checksum": "md5:3ca2527a8418467c67ae056d7507c427",
+      "sha256": "96150ed47dd813f6f8e0fcce54416632256cb937813eb4501f0ddc9853a70dfd"
+    },
+    {
+      "filename": "Reflected_Liouville_Correlations_sources_v1_4_2026-11-27.zip",
+      "url": "https://zenodo.org/api/records/24578924/files/Reflected_Liouville_Correlations_sources_v1_4_2026-11-27.zip/content",
+      "size": 79293,
+      "checksum": "md5:5eba90b70ba28020a6442e3c2a18d56b",
+      "sha256": "499bafea8000cf72b82bb7fbbdf189f3b3a8d8ddc4f23c18565de09590a797aa"
+    }
+  ]
+}
