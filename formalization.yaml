@@ -1,0 +1,75 @@
+version: v0.4
+project:
+  name: Reflected Liouville Correlations and Joint Smoothness
+  description: Occupancy with inactive colours, uniform prime-set tests, gcd layers, moving intervals,
+    squarefree summands, local corrections and a sharp Cesàro example.
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  responsible_maintainers:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.NT
+  - math.PR
+sources:
+- title: Reflected Liouville correlations and joint smoothness laws
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  id: https://doi.org/10.5281/zenodo.24578924
+  type: paper
+  relationship: formalizes
+  location: Section 1, Lemmas 3.2 and 3.3, Propositions 3.4 and 3.5, Section 4, Lemmas 8.1, 8.2 and 8.4,
+    Section 9.
+  note: Partial. The marked transfer, its proof by graph comparison and the full implications of the
+    main theorems remain outside the verified scope.
+  license: CC-BY-4.0
+automation:
+  methods:
+  - method: agent
+    framework: Codex
+    models:
+    - OpenAI GPT-6
+    tool_setup: Lean v4.37.0-rc2 with Mathlib at 0c200c9b54fe785fbaeea52be8f47c60245788bc. Source comparison,
+      proof construction and local replay.
+    prompting_notes: Verify the exact reweighting, quantify its costs, and establish arithmetic and uniformity
+      results needed for the joint laws.
+  notes: The formalization was developed with AI assistance at the author’s request. Author and maintainer
+    metadata identify the project owner. No personal verification of every proof by the author is claimed.
+review:
+  status: agent-reviewed
+  notes: The finite state transfer requires bounds on fifteen stated moments. The weighted squarefree
+    asymptotic and the multiplicative correction are unconditional. See docs/findings.md.
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  scope: The proof development and Solution. Deliberate statement holes occur only in Challenge and are
+    all named in comparator.json.
+fidelity:
+  divergences:
+  - The occupancy law includes unused colours. Its smaller numerical cost pertains to a wider class of
+    prime families.
+  - The arithmetic comparison uses an untruncated finite-difference expansion and a Rankin estimate for
+    all floor errors.
+  - The interval step works for real normed vector spaces. The two sites may have different smoothness
+    densities.
+  - The explicit prime budget may be finite and ordinary integer-valued multiplicative functions suffice.
+  - The final example includes an exact Cesàro value on powers of three. No marked cancellation premise
+    is asserted.
+related_formalizations:
+- id: https://github.com/Vulkin-prog/small-roots-fundamental-units-lean/tree/90e1295fb8a3c30fe48192298347568c6b44dc41
+  relationship: adapts
+  note: 1 modules adapted. See docs/reuse.json for the precise file-level provenance.
+- id: https://github.com/longinuslkr-collab/farey-goldbach-grh/tree/0331e69dceaa03339bd292e57a77f804aa63a2f5
+  relationship: adapts
+  note: Finite gcd layers, affine masks and four signs from KenRui Lin. See NOTICE and docs/findings.md.

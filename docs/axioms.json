@@ -1,0 +1,3304 @@
+{
+  "JointSmoothness.Results.abel_weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.admissible_palette": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.affine_divisor_mask": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.affine_reflection_reduce": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.band_control": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.bernoulli_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.block_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.blocks": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.cesaro_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.cesaro_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.colours": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.complement": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.cost_window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.count_tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.cube_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.cube_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.digit_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.digits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.discrete_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.discrete_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.effective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.effective_squarefree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.error_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.error_cover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.excess": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.expected": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.expected_expansion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.falling_log": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.finite_tests": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.first_digit_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.four_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.four_symbol_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.full_exponent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.generating": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.grid_integral": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.input_expansion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.interval_mesh": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.intervals": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.liouville_reflection_layers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.lipschitz_squarefree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.local_correction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.log_expense": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.lower_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.margin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.masked_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.mass_window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.mixed_reflection_layers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.moebius_reflection_layers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.new_exponent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.normalized": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.objects_scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.occupancy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.occupancy_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.one_site": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.opposite": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.optimum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.optimum_at": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.paired": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.period_fraction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.power_reflection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.prefix_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.prefix_weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.prime_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.product_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.product_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.product_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.product_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.rankin_floor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.rankin_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.recover_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.reflected_disjoint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.reflected_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.reflected_sum_layers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.remove_average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.sample_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.second_digit_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.separated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.sharp_cesaro": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.sixteen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.small_fixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.small_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.small_pow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.source_decomposition": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.square_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.square_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.squarefree_total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.stability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.stationary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.subset_average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.sum_divisor_layers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.tail_rates": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.target_decomposition": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.thin_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.thin_full": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.thin_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.thin_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.tilted_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.two_sets": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.unit_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.Results.upper_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.abel_weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Abel.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.abs_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Averaging.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.admissible_palette": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Four.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.affine_divisor_mask": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Layers.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.affine_reflection_reduce": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Layers.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.aggregate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.aggregate_succ": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/ThinSum.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.area": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.badPrimes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.band": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.band_control": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/ThinCost.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.bernoulli": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.bernoulli_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Cube.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.bernoulli_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Tails.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.between": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.block_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Blocks.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.blocks": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Blocks.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.brackets": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Bumps.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.budget_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Budget.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.central": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.cesaro": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.cesaro_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Cesaro.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.cesaro_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Cesaro.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.cesaro_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Cesaro.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.chance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.chi": {
+    "axioms": [],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.chi_product": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Ternary.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.colours": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Moment.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.complement": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Digital.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.convolution": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.convolution_comm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Cesaro.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.corrected": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.corrected_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/SmallPart.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.cost_window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Threshold.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.count_tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Tails.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.cube_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Cube.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.cube_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Cube.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.damping": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.density_antitone": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Density.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.density_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Density.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.density_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Density.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.density_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Density.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.density_tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Density.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.difference": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.difference_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Expansion.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.digit_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Ternary.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.digits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Ternary.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.discrete": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.discrete_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/GridCount.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.discrete_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/GridCount.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.doubleMean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.doubleWeight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.effective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Threshold.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.effective_squarefree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Squarefree.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.error_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Budget.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.error_cover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Budget.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.errors": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.excess": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/SquareTail.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.expected": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Disjoint.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.expected_expansion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Cube.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.expense": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.expense_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Entropy.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.factor_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Residues.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.factor_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Density.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.factor_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Density.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.falling": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.falling_log": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Entropy.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.falling_recurrence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/ThinSum.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.falling_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Moment.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.finite_prefix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Prefix.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.finite_tests": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Bumps.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.first_digit_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Digital.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.forbidden": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.four_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Four.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.four_symbol_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Layers.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.frequency": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.full_exponent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Tangent.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.generating": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Tails.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.generating_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Tails.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.gridPoint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.grid_cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Mesh.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.grid_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Mesh.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.grid_integrable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Mesh.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.grid_integral": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Mesh.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.grid_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Mesh.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.grid_unit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Bumps.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.hits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.initialSum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.initialSum_succ": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Ternary.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.initial_convolution": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Cesaro.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.input_expansion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Expansion.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.insert_difference": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Expansion.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.interiorTest": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.intervalArrays": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.interval_mesh": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Intervals.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.intervals": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Intervals.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.leftCoeff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.left_control": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/States.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.lift_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Expansion.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.limitCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.liouville_reflection_layers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Layers.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.liouville_sq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/SmallPart.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.lipschitz_squarefree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Squarefree.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.local_correction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/SmallPart.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.log_expense": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Entropy.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.log_increment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Entropy.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.lower_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Typical.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.lower_log": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Tangent.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.margin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Four.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.mark": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.mark_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Mean.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.masked_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Masks.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.mass_window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Threshold.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.mean_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Averaging.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.mean_equiv": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Disjoint.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.mean_prod": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Disjoint.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.mean_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Averaging.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.mean_unit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Disjoint.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.mixed_reflection_layers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Layers.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.modulus": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.modulus_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Rankin.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.moebius_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Prefix.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.moebius_reflection_layers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Layers.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.moments": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.new_exponent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Threshold.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.next_mark": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Partial.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.no_tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/SquareTail.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.normalized": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Entropy.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.objects": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.objects_scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Objects.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.occupancy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Occupancy.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.occupancy_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Mean.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.one_site": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/States.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.ones": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.ones_three": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Ternary.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.ones_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Ternary.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.opposite": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Ternary.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.optimum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Tangent.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.optimum_at": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Tangent.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.ordinary": {
+    "axioms": [],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.pairFree": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.pairPrice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.pair_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Four.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.paired": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Disjoint.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.palette": {
+    "axioms": [],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.partialWeight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.partial_all": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Partial.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.passes": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.passes_period": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "JointSmoothness/Residues.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.penalty": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.penalty_full": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Mean.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.period": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.period_fraction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Density.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.period_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Residues.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.periodic": {
+    "axioms": [],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.periodic_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Periodic.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.periodic_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Periodic.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.picked": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.power_reflection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Cesaro.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.prefix_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Prefix.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.prefix_weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Prefix.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.prepend": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Colours.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.prepend_other": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Partial.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.prepend_row": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Colours.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.prepend_weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Partial.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.price_of_ratio": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/ThinCost.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.prime_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Budget.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.primitiveResidues": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.product_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Density.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.product_dvd_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Rankin.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.product_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Density.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.product_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Density.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.product_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Density.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.q": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.rankin_floor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Rankin.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.rankin_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Rankin.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.reciprocalMass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.recover_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Expansion.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.reflected_disjoint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Objects.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.reflected_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Objects.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.reflected_sum_layers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Layers.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.remove_average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Averaging.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.resHits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.resHits_crt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Periodic.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.resHits_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Periodic.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.resHits_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Periodic.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.resHits_repeat": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Periodic.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.restricted_convolution": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Cesaro.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.rightCoeff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.right_control": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/States.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.rows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/States.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.safe": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.safe_complete": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/SquareTail.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.safe_period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Residues.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.safe_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Residues.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.safe_superset": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/SquareTail.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.sample": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.sample_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Samples.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.sample_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Samples.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.second_digit_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Digital.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.separated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Disjoint.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.sharp_cesaro": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Digital.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.signOf": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.singular": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.sixteen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Masks.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.small_dvd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/SmallPart.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.small_fixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/SmallPart.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.small_log": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/ThinCost.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.small_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/SmallPart.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.small_pow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/SmallPart.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.smoothArrays": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.source": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.source_decomposition": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/States.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.squareTail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.square_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/SquareTail.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.square_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Residues.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.square_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/SquareTail.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.squarefree_total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Squarefree.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.stability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Tangent.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.state": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.stationary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Tangent.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.strikes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.strikes_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/SquareTail.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.subset_average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/ThinSum.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.sum_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Abel.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.sum_damp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/ThinSum.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.sum_divisor_layers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Layers.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.supportAt": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.tail_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/SquareTail.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.tail_rates": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Typical.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.target": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.target_decomposition": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/States.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.telescoping_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Density.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.terminal_site": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/States.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.ternary_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Digital.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.thinD": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.thin_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/ThinCost.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.thin_full": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Partial.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.thin_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Mean.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.thin_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Mean.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.thin_rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/ThinCost.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.thin_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/ThinSum.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.thinned": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.tilted": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.tilted_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Rankin.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.tilted_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Rankin.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.total_hits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Colours.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.total_succ": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Colours.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.trim": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Bumps.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.two_sets": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Objects.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.uniformMean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.unitSign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.unit_away": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Ternary.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.unit_first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Ternary.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.unit_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Ternary.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.unit_second": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Ternary.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.unit_three": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Ternary.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.unit_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Ternary.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.upper_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Typical.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.upper_log": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Tangent.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  },
+  "JointSmoothness.weight_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Abel.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.weight_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/Occupancy.lean",
+    "kind": "theorem"
+  },
+  "JointSmoothness.weightedError": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointSmoothness/BasisData.lean",
+    "kind": "def"
+  }
+}

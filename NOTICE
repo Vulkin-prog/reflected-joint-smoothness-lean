@@ -1,0 +1,22 @@
+Reflected Liouville correlations and joint smoothness laws
+Brice Pouly
+
+The mathematical source is https://doi.org/10.5281/zenodo.24578924
+by Brice Pouly, under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Statements have been translated to Lean. The original article is unchanged.
+
+Adapted from Brice Pouly, under Apache-2.0
+https://github.com/Vulkin-prog/small-roots-fundamental-units-lean/tree/90e1295fb8a3c30fe48192298347568c6b44dc41
+Namespace and imports changed. See docs/reuse.json for all 1 files.
+
+The software in this repository is distributed under Apache-2.0.
+
+JointSmoothness/Layers.lean and its primitiveResidues definition
+adapt portions of QuantitativeReflectedChowla.lean by KenRui Lin (Apache-2.0).
+Source at https://doi.org/10.5281/zenodo.24868160 and
+https://github.com/longinuslkr-collab/farey-goldbach-grh/tree/0331e69dceaa03339bd292e57a77f804aa63a2f5
+Original path lean/FareyGoldbach/QuantitativeReflectedChowla.lean
+SHA-256 214c8c1e51c318af54c8c35a7f1861f0a7e6496451c47f5141a4081f8871d08b
+Selected lines 23–82 and 92–274. Imports, namespace, declaration
+exposure and notation were adapted. No analytic input is taken
+from the conditional assembly in that file.
