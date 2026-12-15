@@ -2,6 +2,8 @@
 
 Lean 4 project for Brice Pouly’s [Zenodo article](https://doi.org/10.5281/zenodo.24578924). It targets one Palomar record. The development is partial. The marked estimate, the proof by graph comparison and both main implications still require work. There has been no submission.
 
+The [eight-page research note](docs/thinned-colours.pdf) ([TeX](docs/thinned-colours.tex)) gives the conditional argument, a borderline result for full palettes and the exact value of the smoothing example. Its references to the Lean sources point to [the proof commit](https://github.com/Vulkin-prog/reflected-joint-smoothness-lean/tree/c3d66e480d52c82fdaf9fcf7abdd65f95b8ea861).
+
 ## What the proofs establish
 
 * [Occupancy and costs](JointSmoothness/Four.lean) include the full and partially active colour laws for both sites. The thinned scheme has a limiting cost strictly between 0.094917384 and 0.094917385. Using this cost requires a marked estimate for the modified prime families.
@@ -26,6 +28,6 @@ python3 scripts/check_sources.py
 
 The last check can also read the Zenodo files from a local directory passed as its argument. It verifies file hashes and every indexed source span. The additional finite tests use exact arithmetic and have [recorded outputs](docs/finite.json).
 
-[Challenge](Challenge.lean) states 100 goals independently of the proof library. Its designated statement holes are intentional. [Solution](Solution.lean) proves them via the library. See [the declarations and their axioms](docs/axioms.json) and [the local Verso check](docs/rendering.json). Palomar’s server checks are separate.
+[Challenge](Challenge.lean) states 100 goals independently of the proof library. Its designated statement holes are intentional. [Solution](Solution.lean) proves them via the library. See [the declarations and their axioms](docs/axioms.json) and [the local Verso check](docs/rendering.json). All six local kernel reports succeeded in a fresh comparison. See [the report](docs/comparator-report.json) and [pinned source hashes](docs/validation.json). Palomar’s server checks are separate.
 
 Software is [Apache-2.0](LICENSE). See [NOTICE](NOTICE) for the sources of adapted code. The article and its headings remain under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). OpenAI Codex (GPT-6) developed these additions for Brice Pouly.

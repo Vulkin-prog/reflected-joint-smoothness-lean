@@ -2,6 +2,8 @@
 
 The version under study is [Zenodo 24578924](https://doi.org/10.5281/zenodo.24578924), 27 November 2026. The [concordance](concordance.md) gives the exact page and source span for every statement. Definitions used by the comparison project are collected in [BasisData](../JointSmoothness/BasisData.lean). The mathematical claims below concern the proof library and [Solution](../Solution.lean). The published paper is unchanged.
 
+The [research note](thinned-colours.pdf) and [LaTeX source](thinned-colours.tex) give the conditional argument for the smaller exponent and a separate critical-power estimate for the full palette. The assembly uses written estimates beyond the formal comparison.
+
 ## Changes to the mathematics
 
 **The factorisation after Lemma 3.2.** A common random colouring can be restricted to any two disjoint sets of objects, leaving the other coordinates arbitrary. The reflected pair need only avoid a common *observed* prime. If a block excludes the primes dividing the total, every pair already has this property, even 6 and 10 at total 16. Global coprimality is still used in the analytic estimate. Squarefreeness enters when changing distinct counts to multiplicity counts available to the readers. See [Objects](../JointSmoothness/Objects.lean), [Blocks](../JointSmoothness/Blocks.lean) and [Averaging](../JointSmoothness/Averaging.lean).

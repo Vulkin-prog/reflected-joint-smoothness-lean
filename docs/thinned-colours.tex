@@ -1,0 +1,273 @@
+\documentclass[11pt,a4paper]{article}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\setlength{\emergencystretch}{2em}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[margin=26mm,headheight=14pt]{geometry}
+\usepackage{xcolor}
+\definecolor{sea}{HTML}{006D70}
+\definecolor{ink}{HTML}{193455}
+\usepackage[colorlinks=true,urlcolor=sea,citecolor=sea,linkcolor=ink,pdfauthor={Research note for Brice Pouly, drafted by OpenAI Codex},pdftitle={Thinning the prime colours in a reflected correlation}]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Reflected Liouville correlations}\fancyhead[R]{\small\color{sea}Thinning the colours}
+\fancyfoot[C]{\small\thepage}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Pp}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\setP}{\mathcal P}
+\newcommand{\lam}{\lambda}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\newcommand{\ab}[1]{\left|#1\right|}
+\newcommand{\repo}{https://github.com/Vulkin-prog/reflected-joint-smoothness-lean}
+\newcommand{\file}[1]{\href{\repo/blob/c3d66e480d52c82fdaf9fcf7abdd65f95b8ea861/JointSmoothness/#1.lean}{\texttt{#1}}}
+\newcommand{\lean}[1]{{\color{sea}\small\textsf{Lean.}}\enspace #1}
+\setlength{\parskip}{.26em}
+\setlength{\parindent}{1.2em}
+\allowdisplaybreaks
+\begin{document}
+\thispagestyle{plain}
+\noindent{\color{sea}\small\sffamily RESEARCH NOTE \hfill FOR CRITICAL REVIEW}
+\vspace{1.6em}
+
+
+
+\noindent{\LARGE\bfseries\color{ink} Thinning the prime colours in a reflected correlation\par}
+\smallskip
+\noindent{\large A sufficient exponent for a modified marked estimate\par}
+\medskip
+\noindent{\small Prepared for Brice Pouly by OpenAI Codex. This note proposes a conditional extension of Proposition 3.5 of \cite{P}. The links identify the parts checked in Lean.}
+
+\section{Which weights must be inverted?}
+A marked estimate charges a summand for each group of prime factors it meets. An integer missing a group has weight zero. One can reduce the cost of restoring ordinary counting by allowing some primes to carry no mark at all. Their identities remain in the exterior integer, so the permitted observations still determine the original block counts.
+
+Write $L=\log N$, $\ell=\log L$, $\theta=1/256$, $Q=\exp(L^{.49})$ and $G=\exp(L^{.20})$. Retain the totals $N/G\le T\le N$ of \cite{P} and its two prime blocks
+\[
+ B_i(T)=\{p\nmid T:\exp(L^{a_i})<p\le\exp(L^{b_i})\},\qquad
+ (a_1,b_1)=(.27,.36),\quad (a_2,b_2)=(.39,.46).
+\]
+Here and below $p$ denotes a prime. Put $w_i=b_i-a_i$ and $x_i=w_i\ell$. All formulas for palette sizes are used only for sufficiently large $N$. In block $i$, independently colour every prime uniformly with one of $s_i$ colours. Only the first $m_i$ colours form groups. Set
+\[
+ m_i=\lceil x_i/2\rceil,\qquad s_i=4m_i-8 .
+\]
+Thus $s_i$ counts possible colours, whereas the group count in the analytic argument is $m_i$. For each active group $g$ put $V_g=\sum_{p\in g}1/p$, $\omega_g(n)=\#\{p\in g:p\mid n\}$ and $\Omega_g(n)=\sum_{p\in g}v_p(n)$. Write $n^\circ$ for the part of $n$ supported outside the active groups, and $n_{\le Q}$ for its entire $Q$-smooth part. Define
+\[
+ W(n)=\prod_g\frac{\omega_g(n)\theta^{\omega_g(n)-1}}{V_g},
+ \quad Y_1(n)=\big((n^\circ)_{\le Q},(\Omega_g(n))_g\big),
+ \quad Y_2(n)=\big(n^\circ,(\Omega_g(n))_g\big).
+\]
+A missing active group gives weight zero. The first reader sees only the short part of the exterior. This distinction matters even for the pure Liouville source.
+
+\begin{theorem}\label{thm:thin}
+Fix a uniformly bounded real source $F$, independent of the colours, and a real $\chi\in C_c^\infty((0,1))$. Assume the marked estimate \eqref{eq:marked} on the regular thinned families defined below, with
+\[
+ \beta>\kappa=\frac4{25}\left(1+\log\frac{512}{769}\right),
+ \qquad .094917384<\kappa<.094917385 .
+\]
+Then the unweighted primitive average \eqref{eq:ordinary} is $O(L^{-c})$ for some fixed $c>0$. In particular, for $F=\lambda$ the marked hypothesis for every fixed $\chi$ implies $\sum_{0<n<N}\lambda(n)\lambda(N-n)=o(N)$ along all totals.
+\end{theorem}
+
+\newpage
+\section{The precise premise and the two readers}
+
+A colouring is regular here if $\frac12\le V_g\le\frac32$ and, for every active group in block $i$, the centred character bound in Section 2 of \cite{P} holds with centring $1/s_i$. Explicitly, on each dyad $[u,2u]$ meeting the block, every subinterval $J$, every Dirichlet character $\xi$ of modulus at most $e^{2L}$ and every $|t|\le2e^{3L}$, require
+\[
+ \left|\sum_{p\in J\cap B_i(T)}
+   \big(\ind_{p\in g}-s_i^{-1}\big)\xi(p)p^{it}\right|
+       \le u \exp(-L^{.27}/100).
+\]
+For $v=T-u$ the required hypothesis is
+\begin{equation}\label{eq:marked}
+ \frac1T\left|\sum_{\substack{0<u<T\\(u,T)=1}}
+ \chi(u/T) F(u) W(u)W(v) A(Y_1(u))D(Y_2(v))\right|
+ \le C L^{-\beta}\norm A_\infty\norm D_\infty .
+\end{equation}
+The threshold and $C$ precede the choices of $T$, the regular colouring and both real readers. This changes the prime family in Proposition 2.2. The new premise cannot be inferred just from that proposition on full partitions. Section 7 of \cite{P} formulates a broader candidate comparison. Its stated group bounds allow these group counts. Applying the candidate there would also require the nonprincipal prime estimates for the groups. The implication proved here starts at \eqref{eq:marked}.
+
+Let $n^*$ be the part outside the two \emph{whole} blocks and put $k_i(n)=\sum_{p\in B_i(T)}v_p(n)$. The coarse observations $\overline Y_1,\overline Y_2$ replace $n^\circ$ by $n^*$ and the group counts by $k_1,k_2$. The conclusion concerns all real $|A_0|,|D_0|\le1$ on these coarse observations. It is
+\begin{equation}\label{eq:ordinary}
+ \frac1T\left|\sum_{\substack{0<u<T\\(u,T)=1}}
+ \chi(u/T) F(u) A_0(\overline Y_1(u))D_0(\overline Y_2(v))\right|
+ \ll L^{-c}.
+\end{equation}
+Both coarse readers are available from the corresponding marked observations. Every block prime is below $Q$ for large $N$. Factor the visible exterior at these primes and add the inactive multiplicities to the reported active ones. Dividing them out gives exactly the required exterior at either site. The choice of the coarse functions is fixed during colour averaging.
+
+\subsection*{Why regular families exist}
+Mertens' estimate~\cite{M} gives $\sum_{p\in B_i(T)}1/p=x_i+o(1)$ uniformly, since the omitted primes dividing $T$ cost at most $(L/\log 2)\exp(-L^{.27})$. For fixed data the two real coordinates of the centred sum have independent summands of absolute value at most one. The exponential inequality for bounded sums \cite{H} bounds the failure probability at half the allowed threshold by $4\exp(-c_0u\exp(-2L^{.27}/100))$. Here $u\ge\frac12\exp(L^{.27})$. A frequency mesh of width $e^{-5L}$ suffices by the derivative bound $O(u\log(2u))$. Dyads, prime endpoints, characters, frequencies and colours together require at most $e^{O(L)}$ tests. Thus simultaneous failure has probability at most $\exp(-\exp(L^{.27}/3))$ for large $L$.
+
+\newpage
+\section{Paying for the active colours only}
+
+On the simultaneous concentration event, take the principal character of modulus one and $t=0$. Partial summation on each dyad gives a reciprocal error $O(\exp(-L^{.27}/100))$ there. The total over $O(L^{.46})$ dyads is $o(1/s_i)$. Consequently every active group has
+\[
+ V_g=\frac{x_i+o(1)}{s_i},\qquad
+ \frac12\le V_g\le\frac{H_i}{s_i}\le1,\qquad H_i=x_i+\frac14 .
+\]
+Indeed $2x_i-8\le s_i<2x_i-4$. The constant subtraction in the palette size gives the lower endpoint slack, which would be lost by rounding a palette of size $2x_i$ upwards. The active counts satisfy $.045\ell\le m_1\le .09\ell$ and $.035\ell\le m_2\le .07\ell$ for large $L$. If one starts with the nonprincipal dyadic prime bounds used in Section 7 of \cite{P}, the corresponding active-group bounds follow by combining the centred estimate with $1/s_i$ times the whole-block sum. Removing primes of $T$ changes the unweighted sum by $O(L)$.
+
+\subsection*{The occupancy factor}
+Consider one block at one site. Let $k$ be the number of distinct factors, $m$ the number of active colours and $s$ the total. Write $K_j$ for the count in colour $j$. Taking expectations of the unnormalized weight gives
+\begin{equation}\label{eq:exact}
+ q(k)=\E\prod_{j=1}^m K_j\theta^{K_j-1}
+  =\frac{(k)_m}{s^m}D^{k-m},\qquad D=1-(1-\theta)\frac ms
+\end{equation}
+when $k\ge m$, and zero otherwise. Each term in the expansion chooses one distinct object of each active colour. The probability of those choices is $s^{-m}$. Each remaining object contributes $\theta$ if active and one otherwise. For example, at $m=1,s=2,k=2$, the two mixed assignments contribute one each, the double hit contributes $2\theta$ and the inactive pair contributes zero. Their average is $(1+\theta)/2$.
+
+The two sites use the \emph{same} colouring. A common prime divisor of $u$ and $v$ divides $T$. Such primes were excluded from the blocks. Thus the observed sets are disjoint even for nonprimitive pairs. This is the exact independence condition in Lemma 3.2 of \cite{P}. The primitive restriction remains part of \eqref{eq:marked}. Distinct and multiplicity counts agree off the block-square exceptions estimated below.
+
+\subsection*{The combined factor}
+For a reader multiplying by $1/q(k)$, the restored group masses cost at most
+\begin{equation}\label{eq:expense}
+ {\cal C}(H,D,m,k)=\frac{(H/s)^m}{q(k)}
+           =\frac{H^m}{(k)_mD^{k-m}} .
+\end{equation}
+The powers of $s$ cancel. This leaves the dependence of $D$ on the unused colours, which can be substantial.
+
+\lean{\file{Mean}, \file{Objects} and \file{Blocks} prove \eqref{eq:exact} and the common-colouring factorization. \file{Entropy} proves \eqref{eq:expense}.}
+
+\newpage
+\section{A finite cost without a Stirling remainder}
+For $x=k/H$, $z=m/H$, $x>z$ and $D>0$, put
+\[
+ R_D(x,z)=z+(x-z)\log\frac{x-z}{D}-x\log x .
+\]
+Integrating the increasing function $\log t$ from $k-m$ to $k$ gives a lower bound for $\log (k)_m$. Substitution into \eqref{eq:expense} gives
+\[
+ \log {\cal C}(H,D,m,k)\le H R_D(x,z).
+\]
+The direction is useful even near a boundary of the retained band. For any $a>0$,
+\begin{equation}\label{eq:stable}
+ R_D(x,z)\le 1-a+(x-z)\log(a/D)+\frac{(x-z-a)^2}a .
+\end{equation}
+Indeed $x\log x\ge x-1$ and $y\log(y/a)\le y(y/a-1)$ for $y=x-z$.
+
+At our choice of $s$ one has
+\[
+ D=\frac{769}{1024}-\frac{255}{128(4m-8)},\qquad
+ D\ge\frac12,\qquad H\left|D-\frac{769}{1024}\right|\le2
+\]
+for $m\ge8$ and $2m-3\le H\le2m+1$. Retain the counts $k$ with
+\begin{equation}\label{eq:central}
+ k>m,\qquad |k/H-m/H-1/2|\le v_0 ,
+\end{equation}
+where $0<v_0\le1/2$ is fixed. Take $a=1/2$ in \eqref{eq:stable}. The logarithm changes by at most twice the change of $D$ on $[1/2,1]$. Since $|\log(512/769)|<1$ and $2v_0^2\le v_0$, we get
+\[
+ \log {\cal C}\le H\left(\frac12+\frac12\log\frac{512}{769}+2v_0\right)+4.
+\]
+Sum this inequality over the two blocks at both sites. The four choices of count are independent in this upper bound, as required when taking two separate reader suprema. Since $H_1+H_2=.16\ell+1/2$, the product of the four costs is at most
+\begin{equation}\label{eq:power}
+ e^{20}L^{\kappa+.64 v_0}.
+\end{equation}
+Fix $v_0$ so that $\kappa+.64v_0<\beta$.
+
+Within idealized uniform palettes the boundary choice is natural. Write $z=m/H$ and $c=(1-\theta)H/s$. The constraint $H/s\ge1/2$ gives $c\ge(1-\theta)/2$. For fixed $z$, $R_{1-cz}(1,z)$ increases with $c$. At the smallest $c$ its derivative in $z$ is $-\log q+cq$, with $q=(1-z)/(1-cz)\in(0,1)$. The minimum for $1/2\le z<1$ is therefore at $z=1/2$. This comparison concerns the cost of this inversion procedure only.
+
+\lean{\file{Tangent}, \file{Threshold}, \file{ThinCost} and \file{Four} prove the finite inequalities and rounding bounds. The decimal enclosure uses the odd series for the logarithm with a rational remainder bound.}
+
+\newpage
+\section{Discarding exceptional counts}
+
+The same comparison handles both tails, even when the desired test has no monotonicity. Let $P$ be a finite prime set, $Z(n)=\{p\in P:p\mid n\}$ and $Z'$ a random subset formed by independent inclusion with probability $1/p$. For every $0\le t\le1$ and $|f|\le1$ on subsets of $P$,
+\begin{equation}\label{eq:cube}
+ \left|\frac1T\sum_{1\le n\le T} f(Z(n))-\E f(Z')\right|
+ \le T^{-t}\exp\left(2\sum_{p\in P}p^{-1+t}\right).
+\end{equation}
+To see this, expand $f(S)=\sum_{A\subseteq S}c_A$ by finite differences. The coefficient $c_A=\sum_{B\subseteq A}(-1)^{|A|-|B|}f(B)$ has modulus at most $2^{|A|}$. For $d=\prod_{p\in A}p$, the difference of the two inclusion probabilities has absolute value
+\[
+ \frac1d-\frac{\lfloor T/d\rfloor}{T}
+ \le\min\left(\frac1d,\frac1T\right)\le T^{-t}d^{-1+t}.
+\]
+Sum the absolute errors over \emph{all} subsets. The resulting product is at most the right side of \eqref{eq:cube}.
+
+For either block take $t=L^{-.46}$. Then $p^t\le e$ and $t\log T\ge L^{.54}-L^{-.26}$. The error in \eqref{eq:cube} is smaller than every fixed inverse power of $L$. Apply it to the indicator of each tail. For the model the generating function at $z>0$ is at most $\exp((z-1)\sum_{p\in P}1/p)$. For $0<\eta<1$, exponential Markov at $z=1\pm\eta$ gives exponents
+\[
+ -x_i\big[(1\pm\eta)\log(1\pm\eta)\mp\eta\big]+o(1)
+\]
+at thresholds $(1\pm\eta)x_i$. Both bracketed numbers are positive. Take $\eta=v_0/4$. For large $L$, $|k-x_i|\le\eta x_i$ implies \eqref{eq:central} since $|m_i-x_i/2|\le1$ and $H_i=x_i+1/4$. Thus the discarded proportion is $O(L^{-c_1})$ for some $c_1>0$. Counting $n=T$ in an upper bound causes no difficulty.
+
+The proportion of integers with a squared block prime is $O(\exp(-L^{.27}))$ by summing reciprocal squares. The same two bounds apply at the reflected site by permutation. Restricting to units decreases the exceptional counts. No independence assertion is needed under that restriction.
+
+\lean{\file{Rankin}, \file{Expansion} and \file{Cube} check \eqref{eq:cube}. \file{Tails} gives the finite exponential inequality. \file{Typical} checks the original numerical exponents in Lemma 3.3 under explicit hypotheses on prime sizes and masses. \file{SquareTail} bounds square exceptions. The passage to the growing analytic blocks here uses Mertens' theorem.}
+
+\newpage
+\section{From the marked estimate to ordinary counting}
+
+\begin{proof}[Proof of Theorem~\ref{thm:thin}]
+For each site define a reader multiplier $J(n)$ to be zero if a count fails \eqref{eq:central}, and $\prod_i1/q_i(k_i(n))$ otherwise, with $q_i$ from \eqref{eq:exact}. This is measurable from each corresponding observation. Apply \eqref{eq:marked} to $A_0J,D_0J$ and multiply by $\prod_g V_g^2$. The weights become the unnormalized products $U(n)$ of the marks. By \eqref{eq:power}, on every regular colouring the adjusted average is bounded in modulus by
+\[
+ C e^{20} L^{-(\beta-\kappa-.64v_0)}.
+\]
+The adjusted sum is defined even on irregular colourings since it uses only $U$. Each single factor $K\theta^{K-1}$ is at most one for $K\ge1$. Moreover \eqref{eq:expense} and $s_i/H_i\le4$ give a polynomial bound in $L$ for the two inverse factors together, since $m_1+m_2=O(\ell)$. The contribution from the irregular colourings is therefore smaller than every fixed negative power of $L$.
+
+Average the adjusted sums over \emph{all} colourings. The square exceptions can be removed at a cost bounded by a polynomial in $L$ times $\exp(-L^{.27})$. On the remaining retained pairs the expected value of $J(u)J(v)U(u)U(v)$ is exactly one. On discarded counts it is zero. The cost of reinstating all omitted pairs in the \emph{unweighted} average is $O(L^{-c_1})$ by the preceding section. This proves \eqref{eq:ordinary}.
+
+For the Liouville application take $A_0=1$ and let $D_0$ read $\lambda(v)$ from $\lambda(v^*)(-1)^{k_1(v)+k_2(v)}$. For an ordinary representation write $d=(n,N)$, $n=du$, $N=dT$. Then $n/N=u/T$ and the signs of $d$ cancel in the pair. The common-divisor bounds of Lemma 4.1 of \cite{P} allow deletion of $d>G$ with negligible cost. For clarity, the two bounds used are
+\begin{equation}\label{eq:gcd}
+ \sum_{d\mid N}d^{-1}\ll\ell,\qquad
+ \sum_{\substack{d\mid N\\d>G}}d^{-1}\ll_A L^{-A}.
+\end{equation}
+For the first, majorize by the geometric Euler factors over $p\mid N$, use Mertens up to $L^2$ and bound the remaining logarithm by $O(L\cdot L^{-2})$. For the second, put $t=1/\ell$ and majorize by $G^{-t}\prod_{p\mid N}(1-p^{-1+t})^{-1}$. Up to $L^2$, $p^t\le e^2$ and the logarithm of the product is $O(1+\log\ell)$. The remaining logarithm is $O(1)$, as there are $O(L)$ distinct prime factors. The factor $G^{-t}$ gives the claim.
+
+The retained strata contribute $O(L^{-c}\ell)$ after normalization by $N$. This proves cancellation against every fixed interior weight. The interval lemma of \cite{P}, proved in \file{Intervals}, now gives the full-interval conclusion.
+\end{proof}
+
+\lean{\file{Averaging} checks the finite error accounting. \file{Layers} checks the exact reindexing. The marked hypothesis, the analytic estimates and the assembly in this section remain written arguments.}
+
+\newpage
+\section{A borderline statement for the original full palettes}
+
+The same finite inequality gives a separate result with no inactive colours. Take $m_i=s_i=\lfloor(255/256)x_i\rfloor$ as in the optimized full-palette case of Proposition 3.5. Suppose the marked upper bound for the Liouville source on those regular full colourings is
+\begin{equation}\label{eq:end}
+ o\big(L^{-51/160}/\ell\big)\,\norm A_\infty\norm D_\infty
+\end{equation}
+for every fixed interior weight, uniformly as in \eqref{eq:marked}. Then the ordinary Liouville correlation is $o(N)$. This gives a condition at the critical power, with an extra factor in the saving.
+
+In this case $D=\theta$, and the geometric mean bound on the active masses allows the \emph{actual} block mass $H=\sum_{p\in B_i(T)}1/p=x_i+o(1)$ in \eqref{eq:expense}. Take $a=D$ in \eqref{eq:stable}. It gives
+\[
+ \log{\cal C}\le(1-D)H+\frac{(k-m-DH)^2}{DH}.
+\]
+Fix $A>1$ and keep $|k-x_i|\le A\sqrt{x_i}$. Eventually $k>m$, and the second term is $O_A(1)$ uniformly in the total. The four costs are bounded by $O_A(L^{51/160})$. As before, irregular colours and square factors are negligible. The adjusted estimate \eqref{eq:end} is now $o_A(1/\ell)$ on each retained primitive stratum. Sum with weights $1/d$ as in \eqref{eq:gcd}.
+
+The remaining count tails must be charged at the original total. In fact $d\le G$ is smaller than every block prime. Hence $B_i(N/d)=B_i(N)$ and $k_i(n/d)=k_i(n)$ on each retained stratum, and the analogous identity holds on the right. The deletion is therefore contained in a single union of four tail events at $N$. One must avoid charging the tail again for each divisor.
+
+Under the independent law in \eqref{eq:cube}, the distinct count has mean $x_i+o(1)$ and variance at most this mean. Chebyshev's inequality bounds the limsup of each normalized tail by $1/A^2$. The comparison error and square exceptions tend to zero. Thus at every fixed weight the limsup of the normalized discrepancy is $O_\chi(A^{-2})$. Take $A\to\infty$ only after the limsup in $N$. Applying the interval result again proves the claim.
+
+\lean{\file{Tangent} proves the quadratic loss bound at the stationary choice, \file{Objects} proves stability of the observed set under multiplication, and \file{Cube} supplies the finite distribution comparison. The two-limit argument is given here in writing.}
+
+\subsection*{What the two comparisons do not decide}
+The value $\kappa$ measures a sufficient cost with changed prime families. The value $51/160$ is the original optimized full-palette cost. Neither computation proves a lower bound on the analytic precision required by any conceivable argument. In particular, the conclusions do not verify the graph transfer for either family.
+
+\newpage
+\section{A separate check on the smoothing example}
+
+The example in Section 9 of \cite{P} admits an exact refinement. Put $f(0)=0$ and let $f(n)$ for positive $n$ be the sign of its unit part modulo three, positive at residue one and negative at residue two. Set $A(n)=\sum_{0\le i\le n}f(i)$ and $C_f(N)=\sum_{i=0}^N f(i)f(N-i)$. At every $k\ge0$,
+\[
+ C_f(3^k)=1-3^k,\qquad
+ \sum_{m<3^k}(3^k-m) C_f(m)=\frac{3^k k(k+2)}9.
+\]
+The second equality shows that the order $x\log^2x$ in that example is attained. For instance the pair of values at $x=27$ is $(-26,45)$.
+
+For $0<i<3^k$, strip the common power of three from $i$ and $3^k-i$. Their unit residues are opposite. This proves the first equality. The elementary identities $f(3n)=f(n)$, $f(3n+1)=1$ and $f(3n+2)=-1$ give
+\[
+ A(3n)=A(n),\qquad A(3n+1)=A(n)+1,\qquad A(3n+2)=A(n).
+\]
+Thus $A(n)$ counts the ones in the ternary expansion. For integer $x\ge1$, summing over the ordered pairs first gives
+\[
+ \sum_{m<x}(x-m)C_f(m)=\sum_{j=0}^{x-1}A(j)A(x-1-j).
+\]
+For $x=3^k$, complementation in $k$ ternary digits fixes every digit one and interchanges zero and two. The last sum is $\sum_{j<x}A(j)^2$. In a uniform word of length $k$ the second moment of the number of ones is $k/3+k(k-1)/9$. This proves the formula.
+
+\lean{\file{Ternary}, \file{Cesaro} and \file{Digital} prove the arithmetic identities, the uniform integer upper bound and the exact second moment by recursion. The proof code is pinned at \href{\repo/tree/c3d66e480d52c82fdaf9fcf7abdd65f95b8ea861}{this revision} for Lean 4.37.0-rc2. The finite layer identities used earlier adapt part of KenRui Lin's \href{https://doi.org/10.5281/zenodo.24868160}{Lean archive}. No signed analytic estimate is imported from that work.}
+
+\begin{thebibliography}{H}
+\bibitem[P]{P} Brice Pouly, \emph{Reflected Liouville correlations and joint smoothness laws}. \href{https://doi.org/10.5281/zenodo.24578924}{Zenodo 24578924}. See Sections 2--4, 7 and 9.
+\bibitem[H]{H} Wassily Hoeffding, \emph{Probability inequalities for sums of bounded random variables}, J. Amer. Statist. Assoc. 58 (1963), 13--30, Theorem 2. \href{https://doi.org/10.1080/01621459.1963.10500830}{DOI 10.1080/01621459.1963.10500830}.
+\bibitem[M]{M} Franz Mertens, \emph{Ein Beitrag zur analytischen Zahlentheorie}, J. reine angew. Math. 78 (1874), 46--62. \href{https://doi.org/10.1515/crll.1874.78.46}{DOI 10.1515/crll.1874.78.46}.
+\end{thebibliography}
+\end{document}
